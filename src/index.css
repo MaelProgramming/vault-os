@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.xterm-viewport {
+    background-color: #1A1A1A !important;
+    overflow-y: auto;
+}
+
+/* Pour cacher la scrollbar moche de xterm */
+.xterm-viewport::-webkit-scrollbar {
+    width: 0px;
+}

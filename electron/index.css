@@ -1,0 +1,9 @@
+.top-bar {
+    -webkit-app-region: drag;
+}
+
+/* On interdit le drag sur les boutons de la barre sinon ils seront incliquables */
+.top-bar button,
+.top-bar span {
+    -webkit-app-region: no-drag;
+}
